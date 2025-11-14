@@ -1,0 +1,58 @@
+spring:
+  application:
+    name: AjacMan
+  main:
+    web-application-type: reactive
+    headless: false
+
+  data:
+    mongodb:
+      # Configuración para contenedor Podman/Docker con autenticación
+      uri: mongodb://general:general@localhost:27017/general?authSource=admin
+      database: general
+
+server:
+  port: 7777
+
+ui:
+  #borders:
+  border-lines:
+      botton-main-line:
+        color: '#a1d2d4'
+        radius: true
+        width: 2
+      text-field-main-line:
+        color: '#d1eced'
+        radius: true
+        width: 1
+
+  fonts:
+    text-field:
+      name: Arial
+      style: 0
+      size: 14
+    button-main:
+      name: Arial
+      style: 1
+      size: 15
+
+combo-box:
+  models:
+    http-codes:
+      - OK 200
+      - CREATED 201
+      - ACCEPTED 202
+      - NO_CONTENT 204
+      - BAD_REQUEST 400
+      - UNAUTHORIZED 401
+      - FORBIDDEN 403
+      - NOT_FOUND 404
+      - METHOD_NOT_ALLOWED 405
+      - CONFLICT 409
+      - UNSUPPORTED_MEDIA_TYPE 415
+      - UNPROCESSABLE_ENTITY 422
+      - INTERNAL_SERVER_ERROR 500
+      - NOT_IMPLEMENTED 501
+      - BAD_GATEWAY 502
+      - SERVICE_UNAVAILABLE 503
+      - GATEWAY_TIMEOUT 504
